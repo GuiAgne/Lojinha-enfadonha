@@ -1,0 +1,20 @@
+{
+    "AVENTAL" : {
+        "Preço" : 10,
+        "Estoque" : 50,
+        "Id_Item" : 1,
+        "Image_ID" : "cat-cats"
+    },
+    "AVENTAL2" : {
+        "Preço" : 14,
+        "Estoque" : 20,
+        "Id_Item" : 2,
+        "Image_ID" : "Test"
+    },
+    "AVENTAL3" : {
+        "Preço" : 200,
+        "Estoque" : 7,
+        "Id_Item" : 3,
+        "Image_ID" : "cat-cats"
+    }
+}
