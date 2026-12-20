@@ -1,20 +1,40 @@
 {
     "AVENTAL" : {
+        "Category" : "Category_Aventais",
         "Preço" : 10,
         "Estoque" : 50,
         "Id_Item" : 1,
-        "Image_ID" : "cat-cats"
+        "Image_ID" : "bora_billFront",
+        "Image_ID_Side" : "bora_billSide",
+        "Is_New" : true
     },
     "AVENTAL2" : {
+        "Category" : "Category_Aventais",
         "Preço" : 14,
         "Estoque" : 20,
         "Id_Item" : 2,
         "Image_ID" : "Test"
     },
     "AVENTAL3" : {
+        "Category" : "Category_Aventais",
         "Preço" : 200,
         "Estoque" : 7,
         "Id_Item" : 3,
         "Image_ID" : "cat-cats"
+    },
+    "Estojo" : {
+        "Category" : "Category_Estojos",
+        "Preço" : 70,
+        "Estoque" : 30,
+        "Id_Item" : 4,
+        "Image_ID" : "beleza-divina"
+    },
+    "Estojo 34" : {
+        "Category" : "Category_Estojos",
+        "Preço" : 86,
+        "Estoque" : 30,
+        "Id_Item" : 5,
+        "Image_ID" : "cat-imageFront",
+        "Image_ID_Side" : "cat-imageSide"
     }
 }

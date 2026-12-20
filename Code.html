@@ -7,13 +7,59 @@
         <link rel="stylesheet" href="style.css">
     </head>
 
-    <body onload="Add_Items()">
+    <body onload="Add_Items(), window.scrollTo(0, 0);">
         <div class="Top_Site">
-            <img class="Icons_Top" src="Icons\Cart_icon.png" alt="carrinho">
-            <img class="notification_icon" id="n_icon" src="Icons/Notification_icon.png">
-            <img class="Icons_Top" src="Icons\Settings_icon.png" alt="configurações">
+            <img class="Icons_Top" src="Icons\Cart_icon.png" alt="carrinho" onclick="active_blur(true, 'Carrinho_Screen')">
+            <div class="notification_icon" id="n_icon"></div>
+            <img class="Icons_Top" src="Icons\Settings_icon.png" alt="configurações" onclick="active_blur(true, 'Config_Screen')">
             <h1>LOJA</h1>
         </div>
+        
+        <div class="blur_screen" id="blur_screen">
+            <div class="Screen_Style" id="Carrinho_Screen">
+                Carrinho
+                <h3>Seus items:</h3>
+                <div class="items_cart_area" id="items_cart_area"></div>
+                <h6 id="total_carrinho_valor">Total: R$0</h6>
+                <button onclick="Buy_System(total_carrinho_valor.textContent)">Comprar</button>
+                <button onclick="active_blur(false, 'Carrinho_Screen')">Voltar</button>
+            </div>
+        </div>
+
+        <div class="Category_area">
+            <h4>Avental s/ touca</h4>
+            <div class="slide_categoryArea" id="Category_Aventais"></div>
+        </div>
+
+        <div class="Category_area">
+            <h4>Avental c/ touca</h4>
+            <div class="slide_categoryArea" id="Category_AventaisTouca"></div>
+        </div>
+
+        <div class="Category_area">
+            <h4>Toucas</h4>
+            <div class="slide_categoryArea" id="Category_Touca"></div>
+        </div>
+
+        <div class="Category_area">
+            <h4>Aventais temáticos</h4>
+            <div class="slide_categoryArea" id="Category_AventaisTematicos"></div>
+        </div>
+
+        <div class="Category_area">
+            <h4>Estojos</h4>
+            <div class="slide_categoryArea" id="Category_Estojos"></div>
+        </div>
+
+        <div class="Category_area">
+            <h4>Capas p/ caderno</h4>
+            <div class="slide_categoryArea" id="Category_Estojos"></div>
+        </div>
+
+        <footer>
+            Você chegou no fim!
+            <button onclick="Back_to_TopSite()">Voltar para o topo</button>
+        </footer>
         
         <script src="script.js"></script>
     </body>
