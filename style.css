@@ -50,21 +50,24 @@ h3 {
 .Top_Site .notification_icon {
     width: 25px;
     height: 25px;
-    background-color: #ff0000;
+    background-image: linear-gradient(to top, #860808, #ff0000);
     display: flex;
+    border: 2px solid rgb(0, 0, 0);
     box-shadow: 0px 0px 10px 0px rgb(70, 70, 70);
     position: fixed;
     border-radius: 100%;
     margin-left: 65px;
     margin-bottom: 50px;
     opacity: 0;
+    pointer-events: none;
 }
 
 .Top_Site .Icons_Top {
     width: 73px;
     height: 73px;
-    background-color: #ffffff;
+    background-color: #585fc4;
     border-radius: 100%;
+    border: 3px solid white;
     cursor: pointer;
     margin-left: 10px;
     margin-right: 20px;
@@ -156,7 +159,7 @@ h3 {
     margin-top: -15px;
 }
 
-.slide_item .button {
+.buttons_styleCart {
     margin-top: 20px;
     margin-right: 40px;
     width: 45px;
@@ -188,8 +191,8 @@ h3 {
 }
 
 .blur_screen .Screen_Style {
-    width: 450px;
-    height: 550px;
+    width: 500px;
+    height: 600px;
     display: none;
     background-color: white;
     margin-left: auto;
@@ -205,31 +208,59 @@ h3 {
     display: flex;
 }
 
+.Screen_Style h6 {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.Screen_Style input {
+    margin-bottom: 25px;
+    width: 45%;
+    text-align: center;
+}
+
 .Screen_Style .items_cart_area {
     background-color: rgb(0, 0, 0, .2);
     width: 100%;
-    height: 150px;
+    height: 380px;
     display: flex;
     align-items: center;
-    flex-direction: row;
+    flex-direction: column;
 
-    overflow-x: auto;
+    flex-shrink: 0;
+
+    overflow-y: auto;
     white-space: nowrap;
 
     scrollbar-width: thin;
 }
 
-.items_cart_area .small_item_icon {
-    width: 100px;
+.items_cart_area .cart_item_icon {
+    width: 90%;
     height: 100px;
     border-radius: 10px;
-    margin-left: 15px;
+    
+    margin-top: 10px;
+    display: flex;
+    flex-shrink: 0;
     border: 3px solid #000000;
+    
+    flex-direction: row;
+    align-items: center;
 }
 
-.small_item_icon h2 {
-    margin-left: 50px;
-    margin-top: 50px;
+.cart_item_icon h6 {
+    bottom: 0;
+    position: relative;
+    background-color: red;
+    right: auto;
+    text-align: right;
+}
+
+.Screen_Style .Informações_cliente {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 footer {

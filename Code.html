@@ -7,7 +7,7 @@
         <link rel="stylesheet" href="style.css">
     </head>
 
-    <body onload="Add_Items(), window.scrollTo(0, 0);">
+    <body onload="Add_Items()">
         <div class="Top_Site">
             <img class="Icons_Top" src="Icons\Cart_icon.png" alt="carrinho" onclick="active_blur(true, 'Carrinho_Screen')">
             <div class="notification_icon" id="n_icon"></div>
@@ -21,8 +21,30 @@
                 <h3>Seus items:</h3>
                 <div class="items_cart_area" id="items_cart_area"></div>
                 <h6 id="total_carrinho_valor">Total: R$0</h6>
-                <button onclick="Buy_System(total_carrinho_valor.textContent)">Comprar</button>
-                <button onclick="active_blur(false, 'Carrinho_Screen')">Voltar</button>
+                <button onclick="active_blur(true, 'Pagamento_Screen')">Continuar Pagamento</button>
+                <button id="back_button" onclick="active_blur(false, 'Carrinho_Screen')">Voltar</button>
+            </div>
+            <div class="Screen_Style" id="Pagamento_Screen">
+                FINALIZAR PAGAMENTO
+                <h3>Informações Pessoais:</h3>
+                <div class="Informações_cliente">
+                    <h6>Nome Completo</h6>
+                    <input type="text" id="nome" placeholder="Digite seu nome completo">
+
+                    <h6 id="email_Text">E-mail</h6>
+                    <input type="email" id="email" placeholder="seuEmail@gmail.com" required>
+
+                    <h6 id="cep_Text">CEP</h6>
+                    <input inputmode="numeric" type="text" id="cep" placeholder="00000-000" maxlength="9" inputmode="numeric">
+
+                    <h3 id="Bairro_Rua_Cidade_cepTEXT">Insira seu Cep.</h3>
+                    
+                    <h6>Número</h6>
+                    <input inputmode="numeric" type="text" id="numero_casa" placeholder="123">
+                </div>
+
+                <button onclick="Buy_System(document.getElementById('total_carrinho_valor').textContent)">Finalizar Comprar & Salvar Informações</button>
+                <button id="back_button" onclick="active_blur(true, 'Carrinho_Screen')">Voltar para Carrinho</button>
             </div>
         </div>
 
